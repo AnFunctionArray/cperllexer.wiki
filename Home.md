@@ -1,6 +1,6 @@
 General info:
 
-Backend doesn't support variable initializations.
+~~Backend doesn't support variable initializations.~~
 
 Void must be typedefed (I don't like it).
 
